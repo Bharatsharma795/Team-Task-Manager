@@ -1,0 +1,28 @@
+# Build output
+target/
+backend/target/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+.classpath
+.factorypath
+.project
+.settings/
+backend/.classpath
+backend/.factorypath
+backend/.project
+backend/.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and env files
+*.log
+.env
+.env.*
+
+# Generated helper docs
+backend/HELP.md

@@ -1,0 +1,7 @@
+.git
+backend/target
+backend/.settings
+backend/.classpath
+backend/.factorypath
+backend/.project
+frontend

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Task Manager | Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="dashboard.html"><span>TT</span>Task Manager</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="project.html">Projects</a>
+      <a href="task.html">Tasks</a>
+    </nav>
+    <button id="logoutBtn" class="ghost-btn">Logout</button>
+  </aside>
+
+  <main class="app-main">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Workspace</p>
+        <h1>Projects</h1>
+      </div>
+      <a class="primary-link" href="task.html">Create task</a>
+    </header>
+
+    <section id="adminProjectPanel" class="panel form-panel">
+      <div class="panel-head">
+        <h2>Create project</h2>
+      </div>
+      <form id="projectForm" class="form grid-form">
+        <div class="field">
+          <label for="projectName">Project name</label>
+          <input id="projectName" name="name" type="text" required minlength="3" placeholder="Website redesign">
+        </div>
+        <div class="field">
+          <label for="description">Description</label>
+          <input id="description" name="description" type="text" required placeholder="Short project goal">
+        </div>
+        <div class="field">
+          <label for="deadline">Deadline</label>
+          <input id="deadline" name="deadline" type="date" required>
+        </div>
+        <button class="primary-btn" type="submit">Add project</button>
+      </form>
+      <p id="projectMessage" class="message" aria-live="polite"></p>
+    </section>
+
+    <section id="adminTeamPanel" class="panel hidden">
+      <div class="panel-head">
+        <h2>Team roles</h2>
+        <button id="refreshUsers" class="secondary-btn" type="button">Refresh</button>
+      </div>
+      <div id="usersList" class="team-list">Loading users...</div>
+      <p id="userMessage" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>All projects</h2>
+        <button id="refreshProjects" class="secondary-btn" type="button">Refresh</button>
+      </div>
+      <div id="projectsList" class="card-grid">Loading projects...</div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>

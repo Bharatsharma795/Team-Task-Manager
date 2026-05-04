@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Task Manager | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="dashboard.html"><span>TT</span>Task Manager</a>
+    <nav>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="project.html">Projects</a>
+      <a href="task.html">Tasks</a>
+    </nav>
+    <button id="logoutBtn" class="ghost-btn">Logout</button>
+  </aside>
+
+  <main class="app-main">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Overview</p>
+        <h1>Dashboard</h1>
+      </div>
+      <div class="user-pill">
+        <span id="userName">User</span>
+        <small id="userRole">MEMBER</small>
+      </div>
+    </header>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <p>Total Tasks</p>
+        <strong id="totalTasks">0</strong>
+      </article>
+      <article class="stat-card">
+        <p>In Progress</p>
+        <strong id="inProgressTasks">0</strong>
+      </article>
+      <article class="stat-card">
+        <p>Completed</p>
+        <strong id="completedTasks">0</strong>
+      </article>
+      <article class="stat-card danger">
+        <p>Overdue</p>
+        <strong id="overdueTasks">0</strong>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Recent Tasks</h2>
+          <a href="task.html">View all</a>
+        </div>
+        <div id="recentTasks" class="list-state">Loading tasks...</div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Projects</h2>
+          <a href="project.html">Manage</a>
+        </div>
+        <div id="projectSummary" class="list-state">Loading projects...</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
